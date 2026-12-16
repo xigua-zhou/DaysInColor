@@ -24,6 +24,43 @@ Turn your life into 30,000 day-cells. Pick one mood per day and give that day a 
 - **Memoir**: timeline, photo wall, history search
 - **Desktop card**: a lightweight quick-entry record
 
+## Desktop UI preview (3.1.0)
+
+[▶ Watch the 35-second illustrated desktop tour (MP4, ~1.9 MB)](assets/desktop/DaysInColor-3.1-macOS.mp4)
+
+![Mood calendar · desktop UI](assets/desktop/pm-02-calendar.png)
+
+<details>
+<summary>Show the other 6 desktop UI screenshots (Today / Earth Online / Memoir / Desktop card / Life track / 30,000-day overview)</summary>
+
+**Today**
+
+![Today · desktop UI](assets/desktop/pm-01-today.png)
+
+**Earth Online**
+
+![Earth Online · desktop UI](assets/desktop/pm-04-earth.png)
+
+**Memoir**
+
+![Memoir · desktop UI](assets/desktop/pm-05-memoir.png)
+
+**Desktop card**
+
+![Desktop card · desktop UI](assets/desktop/pm-13-desktop-card.png)
+
+**Life track**
+
+![Life track · desktop UI](assets/desktop/pm-15-date-linked.png)
+
+**30,000-day overview**
+
+![30,000-day overview · desktop UI](assets/desktop/pm-16-30000-page.png)
+
+</details>
+
+> Note: all screenshots and the video are captured from the actual macOS desktop app 3.1.0 using sample data. They are an illustrated tour, **not a screen recording**, and contain no real personal records.
+
 ## Web demo
 
 No installation required — runs in the browser. The V0.2 demo includes an offline interactive prototype, PRD V0.1 / V0.2 (Markdown + Word) and interface previews. The two-person shared space is simulated within a single browser.
@@ -35,6 +72,18 @@ No installation required — runs in the browser. The V0.2 demo includes an offl
 - Local JSON export and import.
 
 Open `demo/DEMO.html` with Chrome or Edge. See [docs/使用说明.md](docs/使用说明.md) for details (Chinese).
+
+## Repository layout
+
+```
+.
+├── assets/
+│   ├── banner.png / banner.svg   # shared-style banner
+│   └── desktop/                  # 7 desktop UI screenshots + 35s tour MP4
+├── demo/                         # offline web demo (DEMO.html, app.js, style.css)
+├── docs/                         # PRD V0.1 / V0.2, usage and verification notes
+└── screenshots/                  # web demo previews
+```
 
 ## License / privacy
 

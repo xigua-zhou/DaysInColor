@@ -24,6 +24,43 @@
 - **回忆录**：图文时间轴、照片墙、历史检索
 - **桌面卡片**：轻量化记录入口
 
+## 桌面界面预览（3.1.0）
+
+[▶ 观看 35 秒桌面版图文导览视频（MP4，约 1.9 MB）](assets/desktop/DaysInColor-3.1-macOS.mp4)
+
+![心情日历 · 桌面界面](assets/desktop/pm-02-calendar.png)
+
+<details>
+<summary>展开其余 6 张桌面界面截图（今日 / 地球 Online / 回忆录 / 桌面卡片 / 人生轨迹 / 三万天全景）</summary>
+
+**今日**
+
+![今日 · 桌面界面](assets/desktop/pm-01-today.png)
+
+**地球 Online**
+
+![地球 Online · 桌面界面](assets/desktop/pm-04-earth.png)
+
+**回忆录**
+
+![回忆录 · 桌面界面](assets/desktop/pm-05-memoir.png)
+
+**桌面卡片**
+
+![桌面卡片 · 桌面界面](assets/desktop/pm-13-desktop-card.png)
+
+**人生轨迹**
+
+![人生轨迹 · 桌面界面](assets/desktop/pm-15-date-linked.png)
+
+**三万天全景**
+
+![三万天全景 · 桌面界面](assets/desktop/pm-16-30000-page.png)
+
+</details>
+
+> 说明：以上截图与视频均取自实际 macOS 桌面版 3.1.0 界面，使用示例数据制作，属于图文导览，**并非屏幕录制**；不包含任何真实个人记录。
+
 ## 网页 DEMO
 
 无需安装，浏览器即可体验。V0.2 DEMO 包含可离线运行的交互原型、V0.1 / V0.2 产品需求文档（Markdown + Word）以及界面预览图；双人共同空间为同一浏览器内的模拟。
@@ -60,7 +97,8 @@ python3 -m http.server 8765
 │   ├── app.js           # 交互逻辑
 │   └── style.css        # 样式
 ├── assets/
-│   └── banner.png / banner.svg   # 项目横幅（系列统一视觉）
+│   ├── banner.png / banner.svg   # 项目横幅（系列统一视觉）
+│   └── desktop/                  # 桌面版界面截图 7 张 + 35 秒图文导览 MP4
 ├── docs/
 │   ├── PRD_V0.2.md      # 最新需求文档
 │   ├── PRD_V0.1.md      # 初版需求文档
