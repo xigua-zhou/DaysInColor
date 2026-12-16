@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.1.0 — 2026-12-16
+
+- 发布 macOS 桌面版安装包（Apple Silicon / macOS 14.0+）：`DaysInColor-v3.1.0-macOS-arm64.zip`。
+- 安装包仅含应用本体：移除 `LifeMoodCard.dSYM` 调试符号，未打包源码与个人数据，重新做 ad-hoc 签名。
+- README 补充下载地址、系统要求、SHA-256 与未公证说明。
+- 桌面版为 ad-hoc 签名，未经过 Apple 公证；首次打开需右键「打开」或移除隔离属性。
+
 ## 3.1.0 — 桌面应用版本（本机编译产物）
 
 - 本机存在 `日子有颜色.app` 3.1.0（build 9），macOS 14.0+。

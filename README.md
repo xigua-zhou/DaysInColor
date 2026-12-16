@@ -26,9 +26,21 @@ python3 -m http.server 8765
 - **两个人**：创建共同空间，分享当天心情、文字与图片，查看共同时间线（DEMO 内为模拟）
 - **数据与备份**：示例模式 / 个人模式分离，支持 JSON 导出与恢复
 
-## macOS 桌面版（3.1.0）
+## 下载 macOS 桌面版（3.1.0）
 
-本机已有可运行的 macOS 桌面应用（3.1.0，macOS 14.0+），在 DEMO 基础上提供：
+- **安装包**：[DaysInColor-v3.1.0-macOS-arm64.zip](https://github.com/xigua-zhou/DaysInColor/releases/download/v3.1.0/DaysInColor-v3.1.0-macOS-arm64.zip)（见 [Releases](https://github.com/xigua-zhou/DaysInColor/releases/tag/v3.1.0)）
+- **系统要求**：macOS 14.0 及以上，Apple Silicon（arm64）；本包为通用 Mach-O 单架构 arm64，不支持 Intel。
+- **SHA-256**：`7c16266406dd1e6c57e02e731e8a7bca5d26915bd519e15daf49b20f05487fec`
+- **安装**：解压得到 `日子有颜色.app`，拖入「应用程序」。
+- **未公证说明**：应用仅做 ad-hoc 签名，**未经过 Apple 公证（notarized）**，直接双击会被 Gatekeeper 拦截。首次请右键选择「打开」；如提示已损坏，可在终端执行：
+
+```bash
+xattr -dr com.apple.quarantine /Applications/日子有颜色.app
+```
+
+> 放行来自互联网的未公证应用前请自行确认来源。安装包只含应用本体（已移除 dSYM 调试符号，重做 ad-hoc 签名），不含源码、个人数据或本地构建路径；Swift 源码不在本仓库公开。
+
+### 桌面版功能（3.1.0）
 
 - **今日**：五档心情、每日图文、人生进度
 - **心情日历**：一月 / 一年 / 三万天三种时间尺度
@@ -37,7 +49,7 @@ python3 -m http.server 8765
 - **回忆录**：图文时间轴、照片墙、历史检索
 - **桌面卡片**：轻量化记录入口
 
-> 当前仓库暂未包含桌面版的 Swift 源码与安装包，公开内容为网页 DEMO、PRD 与产品文档。
+> 当前仓库公开内容为网页 DEMO、PRD、产品文档与桌面版安装包；桌面版 Swift 源码未公开。
 
 ## 目录结构
 

@@ -17,7 +17,19 @@ Turn your life into 30,000 day-cells. Pick one mood per day and give that day a 
 - Shared space for two people (simulated in the browser demo).
 - Local JSON export and import.
 
-The native macOS app (version 3.1.0) is built separately; its Swift source is not included in this repository yet.
+## Download macOS app (3.1.0)
+
+- **Package**: [DaysInColor-v3.1.0-macOS-arm64.zip](https://github.com/xigua-zhou/DaysInColor/releases/download/v3.1.0/DaysInColor-v3.1.0-macOS-arm64.zip) — see [Releases](https://github.com/xigua-zhou/DaysInColor/releases/tag/v3.1.0)
+- **Requirements**: macOS 14.0+, Apple Silicon (arm64) only.
+- **SHA-256**: `7c16266406dd1e6c57e02e731e8a7bca5d26915bd519e15daf49b20f05487fec`
+- **Install**: unzip, drag `日子有颜色.app` to Applications.
+- **Not notarized**: the app is ad-hoc signed only and has **not been notarized by Apple**, so Gatekeeper blocks a normal double-click. Right-click → Open on first launch, or run:
+
+```bash
+xattr -dr com.apple.quarantine /Applications/日子有颜色.app
+```
+
+The package contains only the app bundle (no dSYM debug symbols; re-signed ad-hoc). No source code, personal data or local build paths are included; the Swift source is not public in this repository.
 
 ## License / privacy
 
