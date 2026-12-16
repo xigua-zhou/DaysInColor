@@ -1,8 +1,10 @@
 # 日子有颜色 · 三万天心情日历
 
-把人生设为 30,000 个日格，每天只选一次心情，为当天留下一个颜色。
-
 **macOS 桌面版 3.1.0**：[下载安装包](https://github.com/xigua-zhou/DaysInColor/releases/download/v3.1.0/DaysInColor-v3.1.0-macOS-arm64.zip) ｜ [Release 页面](https://github.com/xigua-zhou/DaysInColor/releases/tag/v3.1.0)
+
+![DaysInColor 横幅](assets/banner.png)
+
+把人生设为 30,000 个日格，每天只选一次心情，为当天留下一个颜色。
 
 ## 下载 macOS 桌面版（3.1.0）
 
@@ -57,6 +59,8 @@ python3 -m http.server 8765
 │   ├── index.html       # 多文件版入口
 │   ├── app.js           # 交互逻辑
 │   └── style.css        # 样式
+├── assets/
+│   └── banner.png / banner.svg   # 项目横幅（系列统一视觉）
 ├── docs/
 │   ├── PRD_V0.2.md      # 最新需求文档
 │   ├── PRD_V0.1.md      # 初版需求文档

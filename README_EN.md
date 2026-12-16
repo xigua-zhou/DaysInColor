@@ -1,8 +1,10 @@
 # DaysInColor · A 30,000-Day Mood Calendar
 
-Turn your life into 30,000 day-cells. Pick one mood per day and give that day a color.
+![DaysInColor banner](assets/banner.png)
 
 **macOS desktop app 3.1.0**: [Download](https://github.com/xigua-zhou/DaysInColor/releases/download/v3.1.0/DaysInColor-v3.1.0-macOS-arm64.zip) | [Release page](https://github.com/xigua-zhou/DaysInColor/releases/tag/v3.1.0)
+
+Turn your life into 30,000 day-cells. Pick one mood per day and give that day a color.
 
 ## Download macOS app (3.1.0)
 

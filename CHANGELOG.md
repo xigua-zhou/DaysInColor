@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.1.0 — 2026-12-16（视觉与文档）
+
+- 新增系列统一横幅 `assets/banner.png`（附 SVG 源），置于中英文 README 首页。
+- 中英文 README 保留首屏桌面版下载入口，案例与结构说明同步更新。
+
 ## 3.1.0 — 2026-12-16
 
 - 发布 macOS 桌面版安装包（Apple Silicon / macOS 14.0+）：`DaysInColor-v3.1.0-macOS-arm64.zip`。

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="420" viewBox="0 0 1500 420" role="img" aria-label="DaysInColor 日子有颜色 · 三万天心情日历">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF8F1"/>
+      <stop offset="0.55" stop-color="#FDEEE0"/>
+      <stop offset="1" stop-color="#FADFC8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.18" r="0.55">
+      <stop offset="0" stop-color="#E99562" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#E99562" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#B4531F" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1500" height="420" fill="url(#bg)"/>
+  <rect width="1500" height="420" fill="url(#glow)"/>
+
+  <!-- subtle dot grid -->
+  <g fill="#E99562" opacity="0.16">
+    <circle cx="960" cy="38" r="3"/><circle cx="1010" cy="38" r="3"/><circle cx="1060" cy="38" r="3"/><circle cx="1110" cy="38" r="3"/><circle cx="1160" cy="38" r="3"/><circle cx="1210" cy="38" r="3"/><circle cx="1260" cy="38" r="3"/><circle cx="1310" cy="38" r="3"/><circle cx="1360" cy="38" r="3"/><circle cx="1410" cy="38" r="3"/>
+    <circle cx="960" cy="388" r="3"/><circle cx="1010" cy="388" r="3"/><circle cx="1060" cy="388" r="3"/><circle cx="1110" cy="388" r="3"/><circle cx="1160" cy="388" r="3"/><circle cx="1210" cy="388" r="3"/><circle cx="1260" cy="388" r="3"/><circle cx="1310" cy="388" r="3"/><circle cx="1360" cy="388" r="3"/><circle cx="1410" cy="388" r="3"/>
+  </g>
+
+  <!-- left copy -->
+  <g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, Helvetica Neue, Arial, sans-serif">
+    <rect x="84" y="56" width="268" height="44" rx="22" fill="#FFFFFF" opacity="0.78"/>
+    <text x="106" y="85" font-size="21" font-weight="700" letter-spacing="2.5" fill="#B4531F">01 / 03 · AI PRODUCT</text>
+
+    <text x="84" y="180" font-size="92" font-weight="800" letter-spacing="2" fill="#2E1D14">日子有颜色</text>
+    <text x="86" y="236" font-size="40" font-weight="700" letter-spacing="0.5" fill="#C05E25">DaysInColor</text>
+    <text x="86" y="294" font-size="31" font-weight="500" fill="#5A4033">三万天心情日历 · 每天为生活留一种颜色</text>
+
+    <g font-size="23" font-weight="600" fill="#8A4418">
+      <rect x="86" y="328" width="150" height="46" rx="23" fill="#FFFFFF" opacity="0.82"/>
+      <text x="161" y="358" text-anchor="middle">心情日历</text>
+      <rect x="250" y="328" width="150" height="46" rx="23" fill="#FFFFFF" opacity="0.82"/>
+      <text x="325" y="358" text-anchor="middle">人生轨迹</text>
+      <rect x="414" y="328" width="150" height="46" rx="23" fill="#FFFFFF" opacity="0.82"/>
+      <text x="489" y="358" text-anchor="middle">桌面卡片</text>
+    </g>
+  </g>
+
+  <!-- right motif: day grid card -->
+  <g filter="url(#shadow)">
+    <rect x="1020" y="64" width="400" height="292" rx="34" fill="#FFFFFF" opacity="0.94"/>
+  </g>
+  <!-- sun accent -->
+  <circle cx="1372" cy="104" r="30" fill="#E99562"/>
+  <circle cx="1372" cy="104" r="46" fill="none" stroke="#E99562" stroke-opacity="0.35" stroke-width="5"/>
+
+  <!-- 8x5 day tiles (30,000 days metaphor) -->
+  <g>
+    <g transform="translate(1052,102)">
+      <!-- row 1 -->
+      <rect x="0" y="0" width="34" height="34" rx="10" fill="#FFE3CE"/><rect x="46" y="0" width="34" height="34" rx="10" fill="#FFE3CE"/><rect x="92" y="0" width="34" height="34" rx="10" fill="#E99562"/><rect x="138" y="0" width="34" height="34" rx="10" fill="#FFD2B2"/><rect x="184" y="0" width="34" height="34" rx="10" fill="#FFE3CE"/><rect x="230" y="0" width="34" height="34" rx="10" fill="#F5B57C"/><rect x="276" y="0" width="34" height="34" rx="10" fill="#FFE3CE"/><rect x="322" y="0" width="34" height="34" rx="10" fill="#FFD2B2"/>
+      <!-- row 2 -->
+      <rect x="0" y="46" width="34" height="34" rx="10" fill="#FFD2B2"/><rect x="46" y="46" width="34" height="34" rx="10" fill="#F5B57C"/><rect x="92" y="46" width="34" height="34" rx="10" fill="#FFE3CE"/><rect x="138" y="46" width="34" height="34" rx="10" fill="#FFE3CE"/><rect x="184" y="46" width="34" height="34" rx="10" fill="#E99562"/><rect x="230" y="46" width="34" height="34" rx="10" fill="#FFE3CE"/><rect x="276" y="46" width="34" height="34" rx="10" fill="#FFD2B2"/><rect x="322" y="46" width="34" height="34" rx="10" fill="#E99562"/>
+      <!-- row 3 -->
+      <rect x="0" y="92" width="34" height="34" rx="10" fill="#FFE3CE"/><rect x="46" y="92" width="34" height="34" rx="10" fill="#FFE3CE"/><rect x="92" y="92" width="34" height="34" rx="10" fill="#FFD2B2"/><rect x="138" y="92" width="34" height="34" rx="10" fill="#E99562"/><rect x="184" y="92" width="34" height="34" rx="10" fill="#FFE3CE"/><rect x="230" y="92" width="34" height="34" rx="10" fill="#FFE3CE"/><rect x="276" y="92" width="34" height="34" rx="10" fill="#F5B57C"/><rect x="322" y="92" width="34" height="34" rx="10" fill="#FFE3CE"/>
+      <!-- row 4 -->
+      <rect x="0" y="138" width="34" height="34" rx="10" fill="#F5B57C"/><rect x="46" y="138" width="34" height="34" rx="10" fill="#FFE3CE"/><rect x="92" y="138" width="34" height="34" rx="10" fill="#FFE3CE"/><rect x="138" y="138" width="34" height="34" rx="10" fill="#FFD2B2"/><rect x="184" y="138" width="34" height="34" rx="10" fill="#FFE3CE"/><rect x="230" y="138" width="34" height="34" rx="10" fill="#E99562"/><rect x="276" y="138" width="34" height="34" rx="10" fill="#FFE3CE"/><rect x="322" y="138" width="34" height="34" rx="10" fill="#FFD2B2"/>
+      <!-- row 5 -->
+      <rect x="0" y="184" width="34" height="34" rx="10" fill="#FFE3CE"/><rect x="46" y="184" width="34" height="34" rx="10" fill="#FFD2B2"/><rect x="92" y="184" width="34" height="34" rx="10" fill="#F5B57C"/><rect x="138" y="184" width="34" height="34" rx="10" fill="#FFE3CE"/><rect x="184" y="184" width="34" height="34" rx="10" fill="#FFD2B2"/><rect x="230" y="184" width="34" height="34" rx="10" fill="#FFE3CE"/><rect x="276" y="184" width="34" height="34" rx="10" fill="#FFE3CE"/><rect x="322" y="184" width="34" height="34" rx="10" fill="#FFE3CE"/>
+    </g>
+  </g>
+
+  <!-- small floating mood chip -->
+  <g filter="url(#shadow)">
+    <rect x="948" y="220" width="170" height="62" rx="20" fill="#FFFFFF"/>
+  </g>
+  <circle cx="982" cy="251" r="12" fill="#E99562"/>
+  <rect x="1004" y="238" width="88" height="9" rx="4.5" fill="#F4C7A8"/>
+  <rect x="1004" y="256" width="58" height="9" rx="4.5" fill="#FBE0CD"/>
+</svg>
